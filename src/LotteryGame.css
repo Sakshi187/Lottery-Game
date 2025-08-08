@@ -1,0 +1,29 @@
+body{
+    margin: 100px auto;
+    text-align: center;
+}
+div{
+    width: 60%;
+    margin: 100px auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color:rgb(169, 227, 76);
+    
+    /* border: 1px solid black; */
+    
+
+}
+p,span{
+    font-size: 1.6rem;
+    font-weight: 550;
+    display: inline;
+    gap:8px;
+    background-color: rgb(101, 21, 207);
+    padding: 10px;
+    color:white;
+    
+
+}
+
